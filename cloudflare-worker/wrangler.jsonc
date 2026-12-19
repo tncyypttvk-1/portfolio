@@ -1,0 +1,8 @@
+{
+  // Cloudflare Workers (Free plan) version of the Laravel portfolio
+  "name": "tuncay-portfolio",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "observability": { "enabled": true }
+}

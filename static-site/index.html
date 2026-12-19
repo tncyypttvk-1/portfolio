@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tuncay Yaptıtevik | AI Engineering Portfolio</title>
+<meta name="description" content="AI mühendisliğine hazırlanan işletme öğrencisi. Business student training to become an AI engineer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-api="local" data-api-base="">
+<a class="skip" href="#main"><span data-l="tr" lang="tr">İçeriğe geç</span><span data-l="en" lang="en">Skip to content</span></a>
+<header class="bar">
+  <a class="mark" href="#top" aria-label="Tuncay Yaptıtevik">TY</a>
+  <nav aria-label="Menu">
+    <a href="#projects"><span data-l="tr" lang="tr">Projeler</span><span data-l="en" lang="en">Projects</span></a>
+    <a href="#skills"><span data-l="tr" lang="tr">Yetenekler</span><span data-l="en" lang="en">Skills</span></a>
+    <a href="#journey"><span data-l="tr" lang="tr">Yolculuk</span><span data-l="en" lang="en">Journey</span></a>
+    <a href="#contact"><span data-l="tr" lang="tr">İletişim</span><span data-l="en" lang="en">Contact</span></a>
+  </nav>
+  <button class="lang" type="button" aria-label="Dil / Language"><span class="lang-tr">TR</span><span class="lang-en">EN</span></button>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-text">
+      <h1 class="name"><span>Tuncay</span> <span>Yaptıtevik</span></h1>
+      <p class="role"><span data-l="tr" lang="tr">AI mühendisliğine hazırlanan işletme öğrencisi</span><span data-l="en" lang="en">Business student training to become an AI engineer</span></p>
+      <p class="lead"><span data-l="tr" lang="tr">RAG, ajanlar ve deploy üzerine uygulamalı projeler geliştiriyorum. Sorularını aşağıdaki asistana sorabilirsin.</span><span data-l="en" lang="en">I build hands-on projects around RAG, agents and deployment. Ask my assistant anything below.</span></p>
+      <p class="hero-links">
+        <a href="https://www.linkedin.com/in/tuncay-yaptitevik-85343b406" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://github.com/tncyypttvk-1" rel="noopener" target="_blank">GitHub</a>
+      </p>
+    </div>
+
+    <div class="agent" id="agent">
+      <svg class="bot" viewBox="0 0 220 150" role="img" aria-label="Asistan robotu / Assistant robot">
+        <line x1="110" y1="34" x2="110" y2="12" class="bot-stem"/>
+        <circle cx="110" cy="10" r="6" class="bot-led"/>
+        <rect x="8" y="62" width="14" height="40" rx="4" class="bot-ear"/>
+        <rect x="198" y="62" width="14" height="40" rx="4" class="bot-ear"/>
+        <rect x="20" y="34" width="180" height="108" rx="30" class="bot-head"/>
+        <rect x="36" y="56" width="148" height="52" rx="26" class="bot-visor"/>
+        <g class="bot-eyes">
+          <g class="eye" data-cx="84" data-cy="82"><circle cx="84" cy="82" r="15" class="eye-white"/><circle cx="84" cy="82" r="6.5" class="pupil"/></g>
+          <g class="eye" data-cx="136" data-cy="82"><circle cx="136" cy="82" r="15" class="eye-white"/><circle cx="136" cy="82" r="6.5" class="pupil"/></g>
+        </g>
+        <g class="bot-grill"><rect x="88" y="120" width="44" height="3" rx="1.5"/><rect x="94" y="127" width="32" height="3" rx="1.5"/></g>
+      </svg>
+      <div class="console">
+        <ol class="log" aria-live="polite">
+          <li class="msg bot-msg"><span data-l="tr" lang="tr">Merhaba! Ben Tuncay&#39;ın asistanıyım. Projelerini, yeteneklerini ya da bu sitenin nerede çalıştığını sorabilirsin.</span><span data-l="en" lang="en">Hi! I&#39;m Tuncay&#39;s assistant. Ask about his projects, skills, or where this site is running.</span></li>
+        </ol>
+        <form class="ask" autocomplete="off">
+          <label class="sr" for="q"><span data-l="tr" lang="tr">Asistana sor</span><span data-l="en" lang="en">Ask the assistant</span></label>
+          <input id="q" name="q" type="text" maxlength="200" data-ph-tr="Bir soru yaz…" data-ph-en="Type a question…" placeholder="Bir soru yaz…">
+          <button type="submit"><span data-l="tr" lang="tr">Sor</span><span data-l="en" lang="en">Ask</span></button>
+        </form>
+        <div class="chips">
+          <button type="button" class="chip" data-q-tr="En iyi projesi hangisi?" data-q-en="What is his best project?"><span data-l="tr" lang="tr">En iyi projesi hangisi?</span><span data-l="en" lang="en">What is his best project?</span></button>
+          <button type="button" class="chip" data-q-tr="Hangi teknolojileri biliyor?" data-q-en="Which technologies does he know?"><span data-l="tr" lang="tr">Hangi teknolojileri biliyor?</span><span data-l="en" lang="en">Which technologies does he know?</span></button>
+          <button type="button" class="chip" data-q-tr="Bu site nerede çalışıyor?" data-q-en="Where is this site running?"><span data-l="tr" lang="tr">Bu site nerede çalışıyor?</span><span data-l="en" lang="en">Where is this site running?</span></button>
+          <button type="button" class="chip" data-q-tr="Nasıl iletişime geçerim?" data-q-en="How can I contact him?"><span data-l="tr" lang="tr">Nasıl iletişime geçerim?</span><span data-l="en" lang="en">How can I contact him?</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-h">
+    <h2 id="about-h"><span data-l="tr" lang="tr">Hakkımda</span><span data-l="en" lang="en">About</span></h2>
+    <p><span data-l="tr" lang="tr">İstanbul Medeniyet Üniversitesi&#39;nde İşletme okuyorum. Finans ve makine öğrenmesi derslerinde öğrendiklerimi Tech İstanbul bootcamp&#39;leriyle birleştirip çalışan prototiplere dönüştürüyorum. Hedefim 2027&#39;de AI mühendisi olarak çalışmak; odağım uygulamalı LLM ve otomasyon: RAG, ajan araçları, değerlendirme ve bulutta yayınlama.</span><span data-l="en" lang="en">I study Business Administration at Istanbul Medeniyet University. I combine what I learn in finance and machine learning courses with Tech Istanbul bootcamps and turn it into working prototypes. My goal is to work as an AI engineer in 2027, focusing on applied LLMs and automation: RAG, agent tools, evaluation and cloud deployment.</span></p>
+  </section>
+
+  <section class="projects" id="projects" aria-labelledby="projects-h">
+    <h2 id="projects-h"><span data-l="tr" lang="tr">Projeler</span><span data-l="en" lang="en">Projects</span></h2>
+    <article class="featured">
+      <div class="featured-text">
+        <h3>Prom (Prometheus University)</h3>
+        <p class="meta">2026, <span data-l="tr" lang="tr">Tech İstanbul AI Bootcamp + 25 saat ek çalışma</span><span data-l="en" lang="en">Tech Istanbul AI Bootcamp + 25 extra hours</span></p>
+        <p><span data-l="tr" lang="tr">Kurgusal bir üniversite için iki dilli asistan. Qwen2.5-1.5B-Instruct modelini T4 GPU&#39;da QLoRA ile ince ayarladım, üniversite rehberi üzerinde RAG kurdum ve ders arama ile AKTS hesaplama araçları ekledim. 30 soruluk Gemini hakemli testte ortalama 0,78 aldı.</span><span data-l="en" lang="en">A bilingual assistant for a fictional university. I fine-tuned Qwen2.5-1.5B-Instruct with QLoRA on a T4 GPU, built RAG over the university guide and added course search and ECTS calculation tools. It averaged 0.78 on a 30-question Gemini-judged test.</span></p>
+        <p><a class="repo" href="https://github.com/tncyypttvk-1/prom-student-assistant" rel="noopener" target="_blank"><span data-l="tr" lang="tr">Kaynak kodu GitHub&#39;da gör</span><span data-l="en" lang="en">View the source on GitHub</span></a></p>
+      </div>
+      <dl class="spec">
+        <div><dt><span data-l="tr" lang="tr">Model</span><span data-l="en" lang="en">Model</span></dt><dd>Qwen2.5-1.5B-Instruct</dd></div>
+        <div><dt><span data-l="tr" lang="tr">İnce ayar</span><span data-l="en" lang="en">Fine-tuning</span></dt><dd>QLoRA, T4 GPU</dd></div>
+        <div><dt><span data-l="tr" lang="tr">Bilgi erişimi</span><span data-l="en" lang="en">Retrieval</span></dt><dd><span data-l="tr" lang="tr">Üniversite rehberi üzerinde RAG</span><span data-l="en" lang="en">RAG over the university guide</span></dd></div>
+        <div><dt><span data-l="tr" lang="tr">Araçlar</span><span data-l="en" lang="en">Tools</span></dt><dd><span data-l="tr" lang="tr">Ders arama, AKTS hesaplama</span><span data-l="en" lang="en">Course search, ECTS calculator</span></dd></div>
+        <div><dt><span data-l="tr" lang="tr">Değerlendirme</span><span data-l="en" lang="en">Evaluation</span></dt><dd><span data-l="tr" lang="tr">0,78 / 1 (30 soru, Gemini hakem)</span><span data-l="en" lang="en">0.78 / 1 (30 questions, Gemini judge)</span></dd></div>
+      </dl>
+    </article>
+    <div class="project-list">
+      <article class="project">
+        <h3>Gece Kulağı</h3>
+        <p class="meta">2026, <span data-l="tr" lang="tr">Takım kaptanı</span><span data-l="en" lang="en">Team captain</span></p>
+        <p><span data-l="tr" lang="tr">Wilo Water AI Hackathon projesi. Telefon, binanın hidroforunu gece boyunca dinleyip gece su çekişini ve olası kaçakları işaretliyor. CasparAi takımının kaptanı olarak prototip ve sunumu hazırladık.</span><span data-l="en" lang="en">Wilo Water AI Hackathon project. A phone listens to a building&#39;s booster pump overnight and flags night-time water draw and possible leaks. As captain of team CasparAi I led the prototype and pitch.</span></p>
+        <p class="stack">Audio AI, Prototype, Pitch</p>
+      </article>
+      <article class="project">
+        <h3>Cami Radar</h3>
+        <p class="meta">2026, <span data-l="tr" lang="tr">Gerçek bir iş ihtiyacı için</span><span data-l="en" lang="en">Built for a real business need</span></p>
+        <p><span data-l="tr" lang="tr">Aile şirketimiz (cami yerden ısıtma ve halı) için müşteri bulma uygulaması. Haritada inşaatı süren camiye dokununca konumu ve aranacak telefon numarası görünüyor.</span><span data-l="en" lang="en">A lead-finding app for our family business (mosque underfloor heating and carpets). Tap a mosque under construction on the map to see its location and a phone number to call.</span></p>
+        <p class="stack">Google AI Studio, Maps, GitHub</p>
+      </article>
+      <article class="project">
+        <h3>Zihinex</h3>
+        <p class="meta">2026, <span data-l="tr" lang="tr">Kişisel kullanım + portföy</span><span data-l="en" lang="en">Personal use + portfolio</span></p>
+        <p><span data-l="tr" lang="tr">Harita tabanlı not ve hatırlatma uygulaması. İstanbul odaklı; harita iğneleri, takvim ve canlı geri sayımı tek akışta birleştiriyor: ekle, bul, hatırla, tamamla.</span><span data-l="en" lang="en">A map-based notes and reminders app. Istanbul-focused; it combines map pins, a calendar and live countdowns in one flow: add, find, remind, complete.</span></p>
+        <p class="stack">Google AI Studio, TypeScript, IndexedDB</p>
+        <p class="repo-line"><a href="https://github.com/tncyypttvk-1/zihinex" rel="noopener" target="_blank"><span data-l="tr" lang="tr">Kaynak kod</span><span data-l="en" lang="en">Source code</span></a></p>
+      </article>
+      <article class="project">
+        <h3>AI Performance Coach</h3>
+        <p class="meta">2026, <span data-l="tr" lang="tr">Demo aşamasında</span><span data-l="en" lang="en">Demo stage</span></p>
+        <p><span data-l="tr" lang="tr">Fitness ve vücut geliştirme koçu. Salondaki ekipmanı ve hedefleri alıp kişiye özel antrenman programı oluşturan yapay zekâ bu uygulamanın merkezi.</span><span data-l="en" lang="en">A fitness and bodybuilding coach. Its core is the AI that builds a personal workout program from the gym equipment you have and your goals.</span></p>
+        <p class="stack">React, TypeScript, FastAPI (plan)</p>
+      </article>
+      <article class="project">
+        <h3>İstanbul Mobilite Veri Platformu</h3>
+        <p class="meta">2026, <span data-l="tr" lang="tr">Tech İstanbul Data Engineering Bootcamp</span><span data-l="en" lang="en">Tech Istanbul Data Engineering Bootcamp</span></p>
+        <p><span data-l="tr" lang="tr">Data Engineering Bootcamp laboratuvarı. Toplu ulaşım ve trafik verisi için bronze ve silver katmanlarını SQL ile kurdum; tekrar gönderilen günleri düzelterek aylık raporların şişmesini önledim.</span><span data-l="en" lang="en">Data Engineering Bootcamp lab. I built bronze and silver layers in SQL for public transport and traffic data, fixing re-sent days so monthly reports are not inflated.</span></p>
+        <p class="stack">SQL, Medallion, Codespaces</p>
+        <p class="repo-line"><a href="https://github.com/tncyypttvk-1/istanbul-mobilite-veri-platformu" rel="noopener" target="_blank"><span data-l="tr" lang="tr">Kaynak kod</span><span data-l="en" lang="en">Source code</span></a></p>
+      </article>
+      <article class="project">
+        <h3>Ergen depresyonu ML analizi</h3>
+        <p class="meta">2026, <span data-l="tr" lang="tr">İKT446 dönem projesi</span><span data-l="en" lang="en">IKT446 term project</span></p>
+        <p><span data-l="tr" lang="tr">Ülkeler arasında ergen depresyonu yaygınlığını etkileyen faktörleri World Bank WDI ve IHME GBD 2019 verileriyle inceledim; tidymodels ile doğrusal regresyon, karar ağacı ve random forest kurdum.</span><span data-l="en" lang="en">I examined factors behind adolescent depression prevalence across countries using World Bank WDI and IHME GBD 2019 data, building linear regression, decision tree and random forest models with tidymodels.</span></p>
+        <p class="stack">R, tidymodels, Quarto, Reveal.js</p>
+        <p class="repo-line"><a href="https://github.com/tncyypttvk-1/adolescent-depression-predict-ML" rel="noopener" target="_blank"><span data-l="tr" lang="tr">Kaynak kod</span><span data-l="en" lang="en">Source code</span></a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="skills" id="skills" aria-labelledby="skills-h">
+    <h2 id="skills-h"><span data-l="tr" lang="tr">Yetenekler</span><span data-l="en" lang="en">Skills</span></h2>
+    <div class="skill-grid">
+      <div class="skill-group">
+        <h3><span data-l="tr" lang="tr">Yapay zekâ ve LLM</span><span data-l="en" lang="en">AI and LLMs</span></h3>
+        <ul><li>RAG</li><li>QLoRA fine-tuning</li><li>Agent tools</li><li>Embeddings</li><li>LLM-as-judge eval</li><li>Prompt engineering</li></ul>
+      </div>
+      <div class="skill-group">
+        <h3><span data-l="tr" lang="tr">Veri</span><span data-l="en" lang="en">Data</span></h3>
+        <ul><li>Python</li><li>pandas / NumPy</li><li>SQL</li><li>R · tidymodels</li><li>Quarto</li></ul>
+      </div>
+      <div class="skill-group">
+        <h3><span data-l="tr" lang="tr">Bulut ve yayınlama</span><span data-l="en" lang="en">Cloud and deployment</span></h3>
+        <ul><li>AWS EC2</li><li>Google Cloud Compute Engine</li><li>Cloudflare Workers</li><li>Linux · Nginx</li><li>Laravel</li><li>Git · GitHub</li></ul>
+      </div>
+      <div class="skill-group">
+        <h3><span data-l="tr" lang="tr">İş tarafı</span><span data-l="en" lang="en">Business side</span></h3>
+        <ul><li>Finans ve firma değerleme</li><li>Dijital pazarlama</li><li>Ürün sunumu (pitch)</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="journey" id="journey" aria-labelledby="journey-h">
+    <h2 id="journey-h"><span data-l="tr" lang="tr">Eğitim ve sertifikalar</span><span data-l="en" lang="en">Education and certificates</span></h2>
+    <ol class="timeline">
+      <li>
+        <p class="when"><span data-l="tr" lang="tr">Aralık 2026</span><span data-l="en" lang="en">Dec 2026</span></p>
+        <div>
+          <h3><span data-l="tr" lang="tr">Bulut Altyapısı Tasarımı ve Yönetimi Atölyesi</span><span data-l="en" lang="en">Cloud Infrastructure Design and Management Workshop</span></h3>
+          <p>Tech İstanbul, <span data-l="tr" lang="tr">Devam ediyor: AWS, GCP, Azure, Cloudflare</span><span data-l="en" lang="en">Ongoing: AWS, GCP, Azure, Cloudflare</span></p>
+        </div>
+      </li>
+      <li>
+        <p class="when"><span data-l="tr" lang="tr">Aralık 2026</span><span data-l="en" lang="en">Dec 2026</span></p>
+        <div>
+          <h3><span data-l="tr" lang="tr">Build Smarter AI with Embeddings</span><span data-l="en" lang="en">Build Smarter AI with Embeddings</span></h3>
+          <p>IBM SkillsBuild, <span data-l="tr" lang="tr">Sertifika</span><span data-l="en" lang="en">Certificate</span></p>
+        </div>
+      </li>
+      <li>
+        <p class="when"><span data-l="tr" lang="tr">Kasım 2026</span><span data-l="en" lang="en">Nov 2026</span></p>
+        <div>
+          <h3><span data-l="tr" lang="tr">Data Engineering Bootcamp</span><span data-l="en" lang="en">Data Engineering Bootcamp</span></h3>
+          <p>Tech İstanbul, <span data-l="tr" lang="tr">Devam ediyor</span><span data-l="en" lang="en">Ongoing</span></p>
+        </div>
+      </li>
+      <li>
+        <p class="when"><span data-l="tr" lang="tr">Kasım 2026</span><span data-l="en" lang="en">Nov 2026</span></p>
+        <div>
+          <h3><span data-l="tr" lang="tr">Dijital Pazarlama Girişimciliği Sertifika Programı</span><span data-l="en" lang="en">Digital Marketing Entrepreneurship Certificate Program</span></h3>
+          <p>Medeniyet Teknopark, <span data-l="tr" lang="tr">Tamamlandı</span><span data-l="en" lang="en">Completed</span></p>
+        </div>
+      </li>
+      <li>
+        <p class="when"><span data-l="tr" lang="tr">2026</span><span data-l="en" lang="en">2026</span></p>
+        <div>
+          <h3><span data-l="tr" lang="tr">Yapay Zekâ Bootcamp (40 saat)</span><span data-l="en" lang="en">AI Bootcamp (40 hours)</span></h3>
+          <p>Tech İstanbul, <span data-l="tr" lang="tr">Bitirme projesi: Prom</span><span data-l="en" lang="en">Capstone: Prom</span></p>
+        </div>
+      </li>
+      <li>
+        <p class="when"><span data-l="tr" lang="tr">Devam ediyor</span><span data-l="en" lang="en">Ongoing</span></p>
+        <div>
+          <h3><span data-l="tr" lang="tr">İşletme lisans</span><span data-l="en" lang="en">BSc Business Administration</span></h3>
+          <p>İstanbul Medeniyet Üniversitesi, <span data-l="tr" lang="tr">Makine öğrenmesi ve finans dersleri</span><span data-l="en" lang="en">Machine learning and finance courses</span></p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h"><span data-l="tr" lang="tr">İletişim</span><span data-l="en" lang="en">Contact</span></h2>
+    <p><span data-l="tr" lang="tr">Staj, iş ya da proje fikirleri için LinkedIn&#39;den yazabilirsin.</span><span data-l="en" lang="en">For internships, jobs or project ideas, message me on LinkedIn.</span></p>
+    <p class="contact-links">
+      <a href="https://www.linkedin.com/in/tuncay-yaptitevik-85343b406" rel="noopener" target="_blank">LinkedIn</a>
+      <a href="https://github.com/tncyypttvk-1" rel="noopener" target="_blank">GitHub</a>
+    </p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="runtime"><span class="led" aria-hidden="true"></span><span data-l="tr" lang="tr">Çalışma ortamı: AWS Amplify Hosting (statik site)</span><span data-l="en" lang="en">Running on: AWS Amplify Hosting (static site)</span></p>
+  <p>© 2026 Tuncay Yaptıtevik</p>
+</footer>
+<script>window.__PORTFOLIO = {"assistant": {"greeting": {"tr": "Merhaba! Ben Tuncay'ın asistanıyım. Projelerini, yeteneklerini ya da bu sitenin nerede çalıştığını sorabilirsin.", "en": "Hi! I'm Tuncay's assistant. Ask about his projects, skills, or where this site is running."}, "suggestions": {"tr": ["En iyi projesi hangisi?", "Hangi teknolojileri biliyor?", "Bu site nerede çalışıyor?", "Nasıl iletişime geçerim?"], "en": ["What is his best project?", "Which technologies does he know?", "Where is this site running?", "How can I contact him?"]}, "fallback": {"tr": "Bunu henüz bilmiyorum. Projeler, yetenekler, eğitim, sertifikalar, hedefler ya da iletişim hakkında sorabilirsin.", "en": "I don't know that yet. Try asking about projects, skills, education, certificates, goals or contact."}, "intents": [{"id": "greet", "keywords": ["merhaba", "selam", "hello", "hey", "naber"], "answer": {"tr": "Merhaba! Tuncay hakkında ne öğrenmek istersin? Projeler, yetenekler ya da iletişim olabilir.", "en": "Hello! What would you like to know about Tuncay? Projects, skills or contact are good places to start."}}, {"id": "prom", "keywords": ["prom", "prometheus", "rag", "qlora", "qwen", "en iyi", "best", "fine", "ince ayar"], "answer": {"tr": "En kapsamlı projesi Prom: iki dilli bir üniversite asistanı. Qwen2.5-1.5B modelini QLoRA ile ince ayarladı, RAG ve ajan araçları (ders arama, AKTS hesaplama) ekledi; 30 soruluk testte ortalama 0,78 aldı.", "en": "His most complete project is Prom, a bilingual university assistant. He fine-tuned Qwen2.5-1.5B with QLoRA, added RAG and agent tools (course search, ECTS calculation), and it scored 0.78 on a 30-question test."}}, {"id": "projects", "keywords": ["proje", "portfoy", "portfolio", "ne yapti", "work"], "answer": {"tr": "Öne çıkanlar: Prom (RAG + ajan asistan), Gece Kulağı (hackathon, su kaçağı tespiti), Cami Radar (müşteri bulma haritası), Zihinex (harita tabanlı not uygulaması) ve AI Performance Coach (kişisel antrenman programı).", "en": "Highlights: Prom (RAG + agent assistant), Gece Kulağı (hackathon, water leak detection), Cami Radar (lead-finding map), Zihinex (map-based notes app) and AI Performance Coach (personal workout programs)."}}, {"id": "hackathon", "keywords": ["hackathon", "wilo", "gece kulagi", "su", "water", "kacak", "kacag", "leak", "takim", "team"], "answer": {"tr": "Wilo Water AI Hackathon'da CasparAi takımının kaptanıydı. Projeleri Gece Kulağı, telefonla hidroforu gece dinleyip gece su çekişini ve kaçakları işaretliyor.", "en": "He captained team CasparAi at the Wilo Water AI Hackathon. Their project, Gece Kulağı, uses a phone to listen to a booster pump overnight and flag night water draw and leaks."}}, {"id": "cami", "keywords": ["cami", "radar", "mosque", "aile", "family", "isletme sirketi"], "answer": {"tr": "Cami Radar, ailesinin cami ısıtma ve halı işi için yaptığı bir uygulama: haritada inşaatı süren camiyi seçince konum ve telefon görünüyor.", "en": "Cami Radar is an app for his family's mosque heating and carpet business: pick a mosque under construction on the map to see its location and phone number."}}, {"id": "skills", "keywords": ["yetenek", "skill", "teknoloji", "technolog", "stack", "biliyor", "know", "python", "dil", "language"], "answer": {"tr": "LLM tarafında RAG, QLoRA ince ayar, ajan araçları ve embedding; veri tarafında Python, pandas, SQL ve R; bulutta AWS EC2, Google Cloud, Cloudflare Workers, Linux ve Laravel.", "en": "On the LLM side: RAG, QLoRA fine-tuning, agent tools and embeddings; data: Python, pandas, SQL and R; cloud: AWS EC2, Google Cloud, Cloudflare Workers, Linux and Laravel."}}, {"id": "education", "keywords": ["okul", "universite", "university", "egitim", "education", "bolum", "ogrenci", "student", "isletme", "business"], "answer": {"tr": "İstanbul Medeniyet Üniversitesi'nde İşletme okuyor; makine öğrenmesi ve finans derslerini Tech İstanbul bootcamp'leriyle destekliyor.", "en": "He studies Business Administration at Istanbul Medeniyet University and supports his machine learning and finance courses with Tech Istanbul bootcamps."}}, {"id": "certs", "keywords": ["sertifika", "certificate", "bootcamp", "kurs", "course", "ibm", "atolye", "workshop"], "answer": {"tr": "IBM SkillsBuild 'Build Smarter AI with Embeddings', Medeniyet Teknopark Dijital Pazarlama Girişimciliği programı ve Tech İstanbul'un AI bootcamp'i; Data Engineering bootcamp'i ve bulut atölyesi devam ediyor.", "en": "IBM SkillsBuild 'Build Smarter AI with Embeddings', the Medeniyet Teknopark Digital Marketing Entrepreneurship program and Tech Istanbul's AI bootcamp; the Data Engineering bootcamp and cloud workshop are ongoing."}}, {"id": "goal", "keywords": ["hedef", "goal", "plan", "gelecek", "future", "kariyer", "career", "neden", "why"], "answer": {"tr": "Hedefi 2027'de AI mühendisi olarak çalışmak. Odağı uygulamalı LLM ve otomasyon: RAG, ajanlar, değerlendirme ve deploy. İleride TNCY adında bir yapay zekâ şirketi kurmak istiyor.", "en": "His goal is to work as an AI engineer in 2027, focusing on applied LLMs and automation: RAG, agents, evaluation and deployment. Later he wants to found an AI company called TNCY."}}, {"id": "contact", "keywords": ["iletisim", "contact", "ulas", "reach", "linkedin", "github", "mail", "hire", "is teklifi"], "answer": {"tr": "LinkedIn üzerinden mesaj atabilir ya da GitHub'daki projelerine bakabilirsin. Bağlantılar sayfanın en altında.", "en": "Message him on LinkedIn or browse his projects on GitHub. The links are at the bottom of the page."}}, {"id": "runtime", "keywords": ["site", "nerede", "where", "calisiyor", "running", "sunucu", "server", "host", "deploy", "bulut", "cloud", "laravel", "worker", "cloudflare", "gcp", "google"], "answer": {"tr": "{runtime_tr}", "en": "{runtime_en}"}}]}, "runtime": {"label_tr": "AWS Amplify Hosting (statik site)", "label_en": "AWS Amplify Hosting (static site)", "answer_tr": "Bu sürüm AWS Amplify Hosting üzerinde statik site olarak yayınlanıyor; dosyalar CloudFront ağı üzerinden HTTPS ile geliyor. Sunucu tarafında kod çalışmıyor, bu cevabı tarayıcındaki JavaScript üretti.", "answer_en": "This version is published as a static site on AWS Amplify Hosting; files are served over HTTPS through the CloudFront network. No server-side code runs; your browser's JavaScript produced this answer."}};</script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

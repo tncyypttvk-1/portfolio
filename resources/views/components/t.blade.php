@@ -1,0 +1,1 @@
+@props(['o'])<span data-l="tr" lang="tr">{{ $o['tr'] }}</span><span data-l="en" lang="en">{{ $o['en'] }}</span>
