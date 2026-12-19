@@ -44,7 +44,8 @@ composer install --no-dev --optimize-autoloader --no-interaction
 EXTERNAL_IP=$(curl -s -H "Metadata-Flavor: Google" \
   http://metadata.google.internal/computeMetadata/v1/instance/network-interfaces/0/access-configs/0/external-ip || true)
 sed -i "s|^APP_ENV=.*|APP_ENV=production|; s|^APP_DEBUG=.*|APP_DEBUG=false|; s|^APP_URL=.*|APP_URL=http://${EXTERNAL_IP:-localhost}|; s|^LOG_LEVEL=.*|LOG_LEVEL=warning|" .env
-grep -q '^PORTFOLIO_HOST=' .env || echo 'PORTFOLIO_HOST="Google Cloud Compute Engine (Ubuntu 24.04, Nginx, PHP-FPM)"' >> .env
+HOST_LABEL='PORTFOLIO_HOST="Google Cloud Compute Engine (Ubuntu 24.04, Nginx, PHP-FPM)"'
+if grep -q '^PORTFOLIO_HOST=' .env; then sed -i "s|^PORTFOLIO_HOST=.*|${HOST_LABEL}|" .env; else echo "$HOST_LABEL" >> .env; fi
 grep -q '^APP_KEY=base64' .env || php artisan key:generate --force
 php artisan config:cache
 php artisan route:cache
